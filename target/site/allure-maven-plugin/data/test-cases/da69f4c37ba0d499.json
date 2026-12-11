@@ -1,0 +1,126 @@
+{
+  "uid" : "da69f4c37ba0d499",
+  "name" : "Creating an order with user authorization",
+  "fullName" : "order.CreateOrderTest.testCreateOrderWithUserAuthorization",
+  "historyId" : "26c119cfbe6836c2de7ae2db21dfd2a",
+  "time" : {
+    "start" : 1796964691378,
+    "stop" : 1796964697145,
+    "duration" : 5767
+  },
+  "description" : "The order is successfully created if the user is authorized",
+  "descriptionHtml" : "<p>The order is successfully created if the user is authorized</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "The order is successfully created if the user is authorized",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание пользователя",
+      "time" : {
+        "start" : 1796964692577,
+        "stop" : 1796964695502,
+        "duration" : 2925
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "model.UserModel@283bb8b7"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Создание заказа с авторизацией",
+      "time" : {
+        "start" : 1796964696274,
+        "stop" : 1796964696870,
+        "duration" : 596
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "order",
+        "value" : "model.OrderModel@ecc5101"
+      }, {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MTU4NWU5MWNhMDAxYjIzZmY4ZCIsImlhdCI6MTc5Njk2NDY5NiwiZXhwIjoxNzk2OTY1ODk2fQ.iHzKDgUnbQqh-rcwgRMiT6LyUvrSI53xnYotYMLkL_c"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796964696945,
+        "stop" : 1796964697142,
+        "duration" : 197
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MTU4NWU5MWNhMDAxYjIzZmY4ZCIsImlhdCI6MTc5Njk2NDY5NiwiZXhwIjoxNzk2OTY1ODk2fQ.iHzKDgUnbQqh-rcwgRMiT6LyUvrSI53xnYotYMLkL_c"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 3,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "order"
+  }, {
+    "name" : "testClass",
+    "value" : "order.CreateOrderTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testCreateOrderWithUserAuthorization"
+  }, {
+    "name" : "suite",
+    "value" : "order.CreateOrderTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "23128@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "da69f4c37ba0d499.json",
+  "parameterValues" : [ ]
+}

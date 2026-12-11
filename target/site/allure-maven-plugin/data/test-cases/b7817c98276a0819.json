@@ -1,0 +1,105 @@
+{
+  "uid" : "b7817c98276a0819",
+  "name" : "Create user success",
+  "fullName" : "user.CreateUserTest.testCreateUserSuccess",
+  "historyId" : "470994036cb9d6b064f237e48e0a48d",
+  "time" : {
+    "start" : 1796964700830,
+    "stop" : 1796964701245,
+    "duration" : 415
+  },
+  "description" : "When valid data is transmitted, the user is created and the code 200 and ok: true are returned",
+  "descriptionHtml" : "<p>When valid data is transmitted, the user is created and the code 200 and ok: true are returned</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "When valid data is transmitted, the user is created and the code 200 and ok: true are returned",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание пользователя",
+      "time" : {
+        "start" : 1796964700830,
+        "stop" : 1796964701068,
+        "duration" : 238
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "model.UserModel@4d652bc6"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796964701084,
+        "stop" : 1796964701245,
+        "duration" : 161
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MTVkNWU5MWNhMDAxYjIzZmY5OSIsImlhdCI6MTc5Njk2NDcwMSwiZXhwIjoxNzk2OTY1OTAxfQ.kHE5WtsWwlk2Ub5VN0DNLN_eBZkP_xgRcTa9s7Zpcrc"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 2,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "user"
+  }, {
+    "name" : "testClass",
+    "value" : "user.CreateUserTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testCreateUserSuccess"
+  }, {
+    "name" : "suite",
+    "value" : "user.CreateUserTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "23128@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b7817c98276a0819.json",
+  "parameterValues" : [ ]
+}

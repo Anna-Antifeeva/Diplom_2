@@ -1,0 +1,126 @@
+{
+  "uid" : "cb6f95b1ac7bff59",
+  "name" : "Creating an order with wrong list ingredients",
+  "fullName" : "order.CreateOrderTest.testCreateOrderWithWrongListIngredients",
+  "historyId" : "3254d994a934374cc2069cbedacdb394",
+  "time" : {
+    "start" : 1796964699462,
+    "stop" : 1796964700166,
+    "duration" : 704
+  },
+  "description" : "The order is not created with wrong list ingredients, error 500 is returned",
+  "descriptionHtml" : "<p>The order is not created with wrong list ingredients, error 500 is returned</p>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "The order is not created with wrong list ingredients, error 500 is returned",
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание пользователя",
+      "time" : {
+        "start" : 1796964699462,
+        "stop" : 1796964699699,
+        "duration" : 237
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "user",
+        "value" : "model.UserModel@68fce3e5"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Создание заказа с авторизацией",
+      "time" : {
+        "start" : 1796964699715,
+        "stop" : 1796964699874,
+        "duration" : 159
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "order",
+        "value" : "model.OrderModel@25a41143"
+      }, {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MTVjNWU5MWNhMDAxYjIzZmY5NyIsImlhdCI6MTc5Njk2NDcwMCwiZXhwIjoxNzk2OTY1OTAwfQ.vMA4ZKnnfUT5S271zw9FnUs6ODKVg54IqrcMd4yYprU"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    }, {
+      "name" : "Удаление пользователя",
+      "time" : {
+        "start" : 1796964699986,
+        "stop" : 1796964700166,
+        "duration" : 180
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ ],
+      "parameters" : [ {
+        "name" : "accessToken",
+        "value" : "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWI4MTVjNWU5MWNhMDAxYjIzZmY5NyIsImlhdCI6MTc5Njk2NDcwMCwiZXhwIjoxNzk2OTY1OTAwfQ.vMA4ZKnnfUT5S271zw9FnUs6ODKVg54IqrcMd4yYprU"
+      } ],
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 0,
+      "stepsCount" : 0,
+      "hasContent" : true
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 0,
+    "stepsCount" : 3,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "order"
+  }, {
+    "name" : "testClass",
+    "value" : "order.CreateOrderTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "testCreateOrderWithWrongListIngredients"
+  }, {
+    "name" : "suite",
+    "value" : "order.CreateOrderTest"
+  }, {
+    "name" : "host",
+    "value" : "Sir_Morkovkins"
+  }, {
+    "name" : "thread",
+    "value" : "23128@Sir_Morkovkins.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "cb6f95b1ac7bff59.json",
+  "parameterValues" : [ ]
+}

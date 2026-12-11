@@ -1,0 +1,131 @@
+[ {
+  "uid" : "a1ded5cfc65a83a",
+  "name" : "Create user with empty required field name",
+  "time" : {
+    "start" : 1796964700510,
+    "stop" : 1796964700830,
+    "duration" : 320
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "18a24b1b2bdbabc9",
+  "name" : "Create user with empty required field email",
+  "time" : {
+    "start" : 1796964701261,
+    "stop" : 1796964701567,
+    "duration" : 306
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b335eaccd9dca08",
+  "name" : "Create user with empty required field password",
+  "time" : {
+    "start" : 1796964700178,
+    "stop" : 1796964700510,
+    "duration" : 332
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "cb6f95b1ac7bff59",
+  "name" : "Creating an order with wrong list ingredients",
+  "time" : {
+    "start" : 1796964699462,
+    "stop" : 1796964700166,
+    "duration" : 704
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "b7817c98276a0819",
+  "name" : "Create user success",
+  "time" : {
+    "start" : 1796964700830,
+    "stop" : 1796964701245,
+    "duration" : 415
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "80ad09e4bbcfe744",
+  "name" : "Creating an order without user authorization",
+  "time" : {
+    "start" : 1796964697200,
+    "stop" : 1796964697837,
+    "duration" : 637
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "2842c7e9f1fd8863",
+  "name" : "Create non-unique user",
+  "time" : {
+    "start" : 1796964701567,
+    "stop" : 1796964702191,
+    "duration" : 624
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "ff9c78d8a7aafe62",
+  "name" : "Creating an order with ingredients",
+  "time" : {
+    "start" : 1796964698464,
+    "stop" : 1796964699462,
+    "duration" : 998
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "766268e66fde0cce",
+  "name" : "Login user success",
+  "time" : {
+    "start" : 1796964702856,
+    "stop" : 1796964703534,
+    "duration" : 678
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "da69f4c37ba0d499",
+  "name" : "Creating an order with user authorization",
+  "time" : {
+    "start" : 1796964691378,
+    "stop" : 1796964697145,
+    "duration" : 5767
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "cf7018a967530805",
+  "name" : "Login user with wrong field login",
+  "time" : {
+    "start" : 1796964703536,
+    "stop" : 1796964704115,
+    "duration" : 579
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "5e3b20c113107583",
+  "name" : "Login user with wrong field password",
+  "time" : {
+    "start" : 1796964702191,
+    "stop" : 1796964702842,
+    "duration" : 651
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "d8a210f1d8d69ea8",
+  "name" : "Creating an order without ingredients",
+  "time" : {
+    "start" : 1796964697846,
+    "stop" : 1796964698459,
+    "duration" : 613
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]
